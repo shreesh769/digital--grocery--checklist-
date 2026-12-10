@@ -1,9 +1,11 @@
+
 <?php
-// Update these values using the database details from your hosting control panel.
+
 return [
- 'host' => 'localhost',
- 'name' => 'YOUR_DATABASE_NAME',
- 'user' => 'YOUR_DATABASE_USER',
- 'pass' => 'YOUR_DATABASE_PASSWORD',
- 'charset' => 'utf8mb4'
+    'host' => getenv('DB_HOST') ?: 'localhost',
+    'port' => getenv('DB_PORT') ?: '3306',
+    'name' => getenv('DB_NAME') ?: 'grocery_app',
+    'user' => getenv('DB_USER') ?: 'root',
+    'pass' => getenv('DB_PASSWORD') ?: '',
+    'charset' => 'utf8mb4'
 ];
