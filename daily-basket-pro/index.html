@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123b32"><meta name="description" content="A simple, offline-ready grocery inventory companion.">
+<title>Daily Basket — Shopkeeper's Companion</title>
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<aside class="sidebar" id="sidebar">
+  <a class="brand" href="#" aria-label="Daily Basket home"><span class="brand-mark">🧺</span><span><b>Daily Basket</b><small>Shopkeeper's companion</small></span></a>
+  <nav class="nav">
+    <button class="nav-item active" data-page="dashboard"><span>▦</span> Dashboard</button>
+    <button class="nav-item" data-page="inventory"><span>▤</span> Inventory</button>
+    <button class="nav-item" data-page="restock"><span>↗</span> Restock list</button>
+    <button class="nav-item" data-page="reports"><span>▥</span> Reports</button>
+  </nav>
+  <div class="sidebar-bottom"><div class="storage-note"><span class="dot"></span><div><b>Saved on this device</b><small>Your data stays in this browser</small></div></div><button class="nav-item" data-page="settings"><span>⚙</span> Settings & backup</button></div>
+</aside>
+<main class="main">
+<header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div><p class="eyebrow" id="todayLabel">YOUR STORE</p><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><span class="local-pill"><i></i> Device storage</span><button class="primary small" id="addTop">＋ Add product</button></div></header>
+<section class="page active" id="page-dashboard">
+  <div class="welcome"><div><p class="eyebrow light">STORE OVERVIEW</p><h2>Good day. Here's your store at a glance.</h2><p>Keep your shelves organised and know what needs attention.</p></div><div class="basket-art">🧺</div></div>
+  <div class="stats-grid">
+    <article class="stat-card"><div class="stat-top"><span>Total products</span><span class="stat-icon">▤</span></div><strong id="statProducts">0</strong><small>Products in your inventory</small></article>
+    <article class="stat-card"><div class="stat-top"><span>Low stock</span><span class="stat-icon amber">!</span></div><strong id="statLow">0</strong><small>At or below minimum quantity</small></article>
+    <article class="stat-card"><div class="stat-top"><span>Out of stock</span><span class="stat-icon red">×</span></div><strong id="statOut">0</strong><small>Items that need replenishing</small></article>
+    <article class="stat-card"><div class="stat-top"><span>Inventory value</span><span class="stat-icon green">₹</span></div><strong id="statValue">₹0</strong><small>Based on purchase price</small></article>
+  </div>
+  <div class="content-grid">
+    <article class="panel"><div class="panel-heading"><div><h3>Stock that needs attention</h3><p>Products running low or unavailable</p></div><button class="text-btn" data-goto="inventory">View inventory →</button></div><div id="attentionList" class="attention-list"></div></article>
+    <article class="panel quick-panel"><div class="panel-heading"><div><h3>Quick actions</h3><p>Common store tasks</p></div></div><button class="quick-action" id="quickAdd"><span class="quick-icon">＋</span><span><b>Add a product</b><small>Enter a new item into your store</small></span><span class="chev">›</span></button><button class="quick-action" data-goto="restock"><span class="quick-icon amber-bg">↗</span><span><b>Prepare restock list</b><small>Review items that need ordering</small></span><span class="chev">›</span></button><button class="quick-action" data-goto="settings"><span class="quick-icon blue-bg">⇧</span><span><b>Back up your data</b><small>Keep a safe copy of your records</small></span><span class="chev">›</span></button></article>
+  </div>
+  <article class="panel recent-panel"><div class="panel-heading"><div><h3>Recently updated</h3><p>Your latest inventory changes</p></div><button class="text-btn" data-goto="inventory">See all →</button></div><div class="table-wrap"><table><thead><tr><th>Product</th><th>Category</th><th>Stock</th><th>Last updated</th></tr></thead><tbody id="recentRows"></tbody></table></div></article>
+</section>
+<section class="page" id="page-inventory">
+  <div class="section-intro"><div><h2>Your inventory</h2><p>Add, edit and monitor everything in your store.</p></div><button class="primary" id="addInventory">＋ Add product</button></div>
+  <div class="toolbar"><label class="searchbox">⌕ <input id="searchInput" type="search" placeholder="Search products or categories…"></label><select id="categoryFilter" aria-label="Filter category"><option value="">All categories</option></select><select id="stockFilter" aria-label="Filter stock"><option value="">All stock levels</option><option value="in">In stock</option><option value="low">Low stock</option><option value="out">Out of stock</option></select></div>
+  <div class="panel inventory-panel"><div class="inventory-meta"><span id="inventoryCount">0 products</span><span>Tap a product to edit its details</span></div><div class="table-wrap"><table><thead><tr><th>Product</th><th>Category</th><th>Quantity</th><th>Min. stock</th><th>Purchase price</th><th>Status</th><th></th></tr></thead><tbody id="inventoryRows"></tbody></table></div><div id="emptyInventory" class="empty-state"><span>📦</span><b>No products found</b><p>Add your first product or change your filters.</p><button class="primary" id="emptyAdd">＋ Add product</button></div></div>
+</section>
+<section class="page" id="page-restock">
+  <div class="section-intro"><div><h2>Restock planner</h2><p>Build a clear list of products that need replenishing.</p></div><button class="secondary" id="copyRestock">Copy list</button></div>
+  <div class="panel"><div class="panel-heading"><div><h3>Suggested restock items</h3><p>Based on each product's minimum stock level</p></div><span class="count-badge" id="restockCount">0 items</span></div><div id="restockItems" class="restock-items"></div><div id="emptyRestock" class="empty-state"><span>✓</span><b>All stocked up</b><p>There are no low-stock products right now.</p></div></div>
+</section>
+<section class="page" id="page-reports">
+  <div class="section-intro"><div><h2>Store reports</h2><p>A simple summary of your current inventory.</p></div><button class="secondary" id="downloadReport">Download CSV</button></div>
+  <div class="stats-grid report-stats"><article class="stat-card"><small>Different categories</small><strong id="reportCategories">0</strong></article><article class="stat-card"><small>Total units in stock</small><strong id="reportUnits">0</strong></article><article class="stat-card"><small>Potential restock items</small><strong id="reportRestock">0</strong></article><article class="stat-card"><small>Estimated stock value</small><strong id="reportValue">₹0</strong></article></div>
+  <article class="panel"><div class="panel-heading"><div><h3>Category overview</h3><p>Product count and stock value by category</p></div></div><div id="categoryReport" class="category-report"></div></article>
+</section>
+<section class="page" id="page-settings">
+  <div class="section-intro"><div><h2>Settings & backup</h2><p>Manage your local data and keep a backup safe.</p></div></div>
+  <div class="settings-grid">
+    <article class="panel settings-card"><div class="settings-icon">⇧</div><h3>Export a backup</h3><p>Download all products and settings as a JSON file. Keep it somewhere safe.</p><button class="primary" id="exportBackup">Download backup</button></article>
+    <article class="panel settings-card"><div class="settings-icon blue-bg">⇩</div><h3>Restore a backup</h3><p>Import a Daily Basket backup file. This replaces the records currently stored on this device.</p><label class="secondary file-button">Choose backup file<input type="file" id="importFile" accept=".json,application/json" hidden></label></article>
+    <article class="panel settings-card"><div class="settings-icon amber-bg">▣</div><h3>Storage information</h3><p id="storageInfo">Your data is saved in this browser on this device.</p><span class="local-pill"><i></i> Local device storage</span></article>
+    <article class="panel settings-card danger-card"><div class="settings-icon red-bg">!</div><h3>Clear all records</h3><p>Permanently remove all products saved in this browser. Export a backup first if you may need these records.</p><button class="danger" id="clearData">Clear all data</button></article>
+  </div>
+  <div class="notice"><b>Important:</b> Render hosts the app, but it does not store your inventory records. Data is local to this browser. Use backups before changing phones, browsers or clearing site data.</div>
+</section>
+</main></div>
+<div class="modal-backdrop" id="productModal" aria-hidden="true"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-head"><div><p class="eyebrow">INVENTORY DETAILS</p><h2 id="modalTitle">Add product</h2></div><button class="icon-btn" id="closeModal" aria-label="Close">×</button></div><form id="productForm"><input type="hidden" id="productId"><div class="form-grid"><label class="field full">Product name *<input id="productName" required maxlength="80" placeholder="e.g. Basmati rice"></label><label class="field">Category *<input id="productCategory" required maxlength="40" list="categorySuggestions" placeholder="e.g. Grains"><datalist id="categorySuggestions"><option>Grains</option><option>Dairy</option><option>Snacks</option><option>Beverages</option><option>Household</option><option>Personal care</option><option>Fruits & vegetables</option></datalist></label><label class="field">Unit<input id="productUnit" maxlength="20" placeholder="e.g. kg, packet, piece" value="pcs"></label><label class="field">Quantity in stock *<input id="productQty" type="number" min="0" step="1" required value="0"></label><label class="field">Minimum stock level<input id="productMin" type="number" min="0" step="1" value="5"></label><label class="field">Purchase price (₹)<input id="productPrice" type="number" min="0" step="0.01" value="0"></label><label class="field">Selling price (₹)<input id="productSell" type="number" min="0" step="0.01" value="0"></label></div><div class="modal-actions"><button type="button" class="secondary" id="cancelModal">Cancel</button><button type="submit" class="primary">Save product</button></div></form></section></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
