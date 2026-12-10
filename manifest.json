@@ -1,8 +1,0 @@
-{
-  "name": "Daily Basket Shop Manager",
-  "short_name": "Daily Basket",
-  "start_url": "/",
-  "display": "standalone",
-  "background_color": "#f5f6f0",
-  "theme_color": "#1f503b"
-}
