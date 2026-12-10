@@ -1,0 +1,384 @@
+{
+  "Rice & grains": [
+    [
+      "Rice",
+      "India Gate / Daawat / Fortune",
+      "🍚",
+      "kg"
+    ],
+    [
+      "Basmati rice",
+      "India Gate / Daawat",
+      "🍚",
+      "kg"
+    ],
+    [
+      "Wheat flour (atta)",
+      "Aashirvaad / Fortune",
+      "🌾",
+      "kg"
+    ],
+    [
+      "Poha",
+      "MTR / local brands",
+      "🌾",
+      "kg"
+    ],
+    [
+      "Rava / sooji",
+      "MTR / local brands",
+      "🌾",
+      "kg"
+    ],
+    [
+      "Oats",
+      "Quaker / Saffola",
+      "🥣",
+      "kg"
+    ]
+  ],
+  "Pulses & lentils": [
+    [
+      "Toor dal",
+      "Tata Sampann / Fortune",
+      "🫘",
+      "kg"
+    ],
+    [
+      "Moong dal",
+      "Tata Sampann",
+      "🫘",
+      "kg"
+    ],
+    [
+      "Chana dal",
+      "Tata Sampann",
+      "🫘",
+      "kg"
+    ],
+    [
+      "Urad dal",
+      "Fortune",
+      "🫘",
+      "kg"
+    ],
+    [
+      "Masoor dal",
+      "Tata Sampann",
+      "🫘",
+      "kg"
+    ],
+    [
+      "Rajma",
+      "Fortune",
+      "🫘",
+      "kg"
+    ]
+  ],
+  "Oils & ghee": [
+    [
+      "Sunflower oil",
+      "Fortune / Saffola",
+      "🫒",
+      "litre"
+    ],
+    [
+      "Groundnut oil",
+      "Fortune / Gemini",
+      "🫒",
+      "litre"
+    ],
+    [
+      "Mustard oil",
+      "Dhara / Engine",
+      "🫒",
+      "litre"
+    ],
+    [
+      "Coconut oil",
+      "Parachute / KLF",
+      "🥥",
+      "litre"
+    ],
+    [
+      "Desi ghee",
+      "Amul / Gowardhan",
+      "🧈",
+      "kg"
+    ]
+  ],
+  "Spices & masalas": [
+    [
+      "Turmeric powder",
+      "Everest / MDH",
+      "🌕",
+      "packet"
+    ],
+    [
+      "Red chilli powder",
+      "Everest / Aachi",
+      "🌶️",
+      "packet"
+    ],
+    [
+      "Coriander powder",
+      "Everest / MDH",
+      "🌿",
+      "packet"
+    ],
+    [
+      "Cumin seeds",
+      "Tata Sampann",
+      "🌿",
+      "packet"
+    ],
+    [
+      "Garam masala",
+      "Everest / MDH",
+      "🧂",
+      "packet"
+    ],
+    [
+      "Sambar powder",
+      "MTR / Aachi",
+      "🧂",
+      "packet"
+    ]
+  ],
+  "Dairy & eggs": [
+    [
+      "Milk",
+      "Amul / Nandini",
+      "🥛",
+      "litre"
+    ],
+    [
+      "Curd",
+      "Amul / Nandini",
+      "🥣",
+      "packet"
+    ],
+    [
+      "Paneer",
+      "Amul / Nandini",
+      "🧀",
+      "packet"
+    ],
+    [
+      "Butter",
+      "Amul / Britannia",
+      "🧈",
+      "packet"
+    ],
+    [
+      "Eggs",
+      "Local suppliers",
+      "🥚",
+      "piece"
+    ]
+  ],
+  "Snacks & biscuits": [
+    [
+      "Potato chips",
+      "Lay's / Bingo",
+      "🥔",
+      "packet"
+    ],
+    [
+      "Bhujia",
+      "Haldiram's / Bikaji",
+      "🥨",
+      "packet"
+    ],
+    [
+      "Biscuits",
+      "Britannia / Parle",
+      "🍪",
+      "packet"
+    ],
+    [
+      "Instant noodles",
+      "Maggi / Yippee",
+      "🍜",
+      "packet"
+    ],
+    [
+      "Papad",
+      "Lijjat / Haldiram's",
+      "🥠",
+      "packet"
+    ]
+  ],
+  "Beverages": [
+    [
+      "Tea",
+      "Tata Tea / Brooke Bond",
+      "🍵",
+      "packet"
+    ],
+    [
+      "Coffee",
+      "Nescafé / Bru",
+      "☕",
+      "packet"
+    ],
+    [
+      "Packaged water",
+      "Bisleri / Kinley",
+      "💧",
+      "bottle"
+    ],
+    [
+      "Fruit juice",
+      "Real / Tropicana",
+      "🧃",
+      "pack"
+    ],
+    [
+      "Soft drinks",
+      "Coca-Cola / Pepsi",
+      "🥤",
+      "bottle"
+    ]
+  ],
+  "Personal care": [
+    [
+      "Bathing soap",
+      "Dove / Lux / Lifebuoy",
+      "🧼",
+      "piece"
+    ],
+    [
+      "Shampoo",
+      "Dove / Clinic Plus",
+      "🧴",
+      "bottle"
+    ],
+    [
+      "Toothpaste",
+      "Colgate / Pepsodent",
+      "🪥",
+      "tube"
+    ],
+    [
+      "Toothbrush",
+      "Oral-B / Colgate",
+      "🪥",
+      "piece"
+    ],
+    [
+      "Sanitary pads",
+      "Whisper / Stayfree",
+      "🩷",
+      "pack"
+    ]
+  ],
+  "Home care": [
+    [
+      "Detergent powder",
+      "Surf Excel / Ariel",
+      "🧺",
+      "kg"
+    ],
+    [
+      "Dishwash liquid",
+      "Vim / Pril",
+      "🧽",
+      "bottle"
+    ],
+    [
+      "Floor cleaner",
+      "Lizol / Nimyle",
+      "🧹",
+      "bottle"
+    ],
+    [
+      "Toilet cleaner",
+      "Harpic / Domex",
+      "🧴",
+      "bottle"
+    ],
+    [
+      "Mosquito repellent",
+      "Goodknight / All Out",
+      "🦟",
+      "piece"
+    ]
+  ],
+  "Fruits & vegetables": [
+    [
+      "Potato",
+      "Local suppliers",
+      "🥔",
+      "kg"
+    ],
+    [
+      "Onion",
+      "Local suppliers",
+      "🧅",
+      "kg"
+    ],
+    [
+      "Tomato",
+      "Local suppliers",
+      "🍅",
+      "kg"
+    ],
+    [
+      "Garlic",
+      "Local suppliers",
+      "🧄",
+      "kg"
+    ],
+    [
+      "Ginger",
+      "Local suppliers",
+      "🫚",
+      "kg"
+    ],
+    [
+      "Banana",
+      "Local suppliers",
+      "🍌",
+      "dozen"
+    ],
+    [
+      "Apple",
+      "Local suppliers",
+      "🍎",
+      "kg"
+    ],
+    [
+      "Coriander leaves",
+      "Local suppliers",
+      "🌿",
+      "bunch"
+    ]
+  ],
+  "Pooja & essentials": [
+    [
+      "Agarbatti",
+      "Cycle Pure / Mangaldeep",
+      "🪔",
+      "pack"
+    ],
+    [
+      "Camphor",
+      "Local brands",
+      "🪔",
+      "pack"
+    ],
+    [
+      "Matchboxes",
+      "Ship / Homelites",
+      "🔥",
+      "box"
+    ],
+    [
+      "Batteries",
+      "Eveready / Duracell",
+      "🔋",
+      "pack"
+    ]
+  ]
+}
